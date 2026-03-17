@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buscador Rick y Mortyr</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <h1>Buscador Rick y Morty</h1>
+        <p class="intro">
+          Busca un personaje
+        </p>
+
+        <form id="search-form" class="search-form">
+          <input
+            id="character-input"
+            type="text"
+            placeholder="Ej: Rick Sanchez"
+            autocomplete="off"
+          />
+          <button type="submit">Buscar</button>
+        </form>
+
+        <p id="message" class="message"></p>
+
+        <article id="character-card" class="character hidden">
+          <img id="character-image" alt="" />
+          <div class="character-info">
+            <h2 id="character-name"></h2>
+            <p><strong>Status:</strong> <span id="character-status"></span></p>
+            <p><strong>Species:</strong> <span id="character-species"></span></p>
+            <p><strong>Gender:</strong> <span id="character-gender"></span></p>
+            <p><strong>Origin:</strong> <span id="character-origin"></span></p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
